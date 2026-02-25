@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Sociales</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Macro Currículo: Ciencias Sociales</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        /* Degradado de fondo tonos tierra para Sociales */
+        .gradient-bg { background: linear-gradient(135deg, #fffbeb 0%, #f5f5f4 100%); } /* amber-50 a stone-100 */
+        .flip-card { perspective: 1000px; height: 220px; cursor: pointer; }
+        .flip-card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.6s; transform-style: preserve-3d; }
+        .flip-card.flipped .flip-card-inner { transform: rotateY(180deg); }
+        .flip-card-front, .flip-card-back { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 1rem; border-radius: 0.75rem; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); text-align: center; }
+        .flip-card-back { transform: rotateY(180deg); }
+        .macro-card { transition: all 0.4s ease; border-left: 5px solid; }
+        .macro-card:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.15); }
+        .icon-container { width: 70px; height: 70px; display: flex; align-items: center; justify-content: center; border-radius: 16px; margin-bottom: 20px; }
+        .unidad-table { width: 100%; border-collapse: separate; border-spacing: 0; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .unidad-table th { background: linear-gradient(135deg, #b45309 0%, #92400e 100%); color: white; font-weight: 600; padding: 16px; text-align: left; } /* Ámbar oscuro */
+        .unidad-table td { padding: 14px 16px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+        .unidad-table tr:hover { background-color: #f9fafb; }
+        .nivel-badge { padding: 6px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+        /* Nuevos colores para badges en gama de tonos tierra */
+        .nivel-emergente { background-color: #fde68a; color: #78350f; } /* amber-200 */
+        .nivel-inicial { background-color: #fcd34d; color: #78350f; } /* amber-300 */
+        .nivel-analitico { background-color: #fbbf24; color: #451a03; } /* amber-400 */
+        .nivel-abstracto { background-color: #d97706; color: #ffffff; } /* amber-600 */
+        .planeacion-link { display: block; padding: 8px 12px; border-radius: 6px; font-size: 13px; font-weight: 500; text-align: center; transition: all 0.2s ease; margin-bottom: 5px; text-decoration: none; }
+        .planeacion-link:hover { transform: translateY(-2px); box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        /* Botones de enlace en tonos tierra */
+        .link-planeacion { background-color: #b45309; color: white; } /* amber-700 */
+        .link-planeacion:hover { background-color: #92400e; } /* amber-800 */
+        .link-resumen { background-color: #78716c; color: white; } /* stone-500 */
+        .link-resumen:hover { background-color: #57534e; } /* stone-600 */
+    </style>
+</head>
+<body class="gradient-bg min-h-screen p-4 sm:p-6 lg:p-8">
+    <div class="w-full max-w-7xl mx-auto bg-white rounded-2xl shadow-2xl p-6 sm:p-8 md:p-12">
+
+        <!-- TÍTULO PRINCIPAL (color tierra) -->
+        <header class="text-center mb-10 md:mb-16">
+            <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-amber-800 tracking-tight">MACRO CURRÍCULO DE CIENCIAS SOCIALES</h1>
+            <p class="mt-2 text-lg sm:text-xl text-stone-700">IED EVELYN ABUCHAIBE DE DAES · CORREGIMIENTO LA PLAYA</p>
+        </header>
+
+        <!-- MISIÓN DEL DEPARTAMENTO -->
+        <div class="mb-12">
+            <h2 class="font-semibold text-amber-700 text-xl mb-3 text-center">Misión del Departamento</h2>
+            <div class="bg-amber-50 border-2 border-amber-200 rounded-xl p-6">
+                <p class="text-gray-700 text-center italic font-medium">
+                    "PORQUE la misión institucional exige formar agentes de cambio capaces de comprender y transformar su realidad social con fundamento ético y analítico, EL DEPARTAMENTO DE CIENCIAS SOCIALES desarrolla en los estudiantes la capacidad de investigar, interpretar, explicar y actuar frente a fenómenos sociales, históricos, territoriales y cívicos PARA que se conviertan en ciudadanos globales informados y líderes comunitarios capaces de proponer soluciones justas, viables y fundamentadas a problemas de su entorno."
+                </p>
+            </div>
+        </div>
+
+        <!-- NAVEGACIÓN RÁPIDA (actualizada a tonos tierra) -->
+        <div class="mb-12">
+            <h2 class="text-2xl font-bold text-amber-800 mb-6 text-center">Navegación Rápida</h2>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                <a href="#vision" class="nav-card bg-amber-50 hover:bg-amber-100 p-4 rounded-lg text-center transition-all duration-300 border-2 border-amber-200">
+                    <i class="fas fa-lightbulb text-amber-600 text-xl mb-2"></i>
+                    <p class="font-semibold text-amber-700">Visión</p>
+                </a>
+                <a href="#lentes" class="nav-card bg-stone-50 hover:bg-stone-100 p-4 rounded-lg text-center transition-all duration-300 border-2 border-stone-200">
+                    <i class="fas fa-search text-stone-600 text-xl mb-2"></i>
+                    <p class="font-semibold text-stone-700">Lentes</p>
+                </a>
+                <a href="#macro-competencias" class="nav-card bg-orange-50 hover:bg-orange-100 p-4 rounded-lg text-center transition-all duration-300 border-2 border-orange-200">
+                    <i class="fas fa-cogs text-orange-600 text-xl mb-2"></i>
+                    <p class="font-semibold text-orange-700">Macro‑competencias</p>
+                </a>
+                <a href="#grandes-ideas" class="nav-card bg-yellow-50 hover:bg-yellow-100 p-4 rounded-lg text-center transition-all duration-300 border-2 border-yellow-200">
+                    <i class="fas fa-brain text-yellow-600 text-xl mb-2"></i>
+                    <p class="font-semibold text-yellow-700">Grandes Ideas</p>
+                </a>
+                <a href="#unidades" class="nav-card bg-amber-50 hover:bg-amber-100 p-4 rounded-lg text-center transition-all duration-300 border-2 border-amber-200">
+                    <i class="fas fa-book-open text-amber-600 text-xl mb-2"></i>
+                    <p class="font-semibold text-amber-700">Unidades</p>
+                </a>
+            </div>
+        </div>
+
+        <!-- VISIÓN DE LA DISCIPLINA (flip cards - tonos tierra) -->
+        <div id="vision" class="mt-12 mb-20">
+            <h2 class="font-semibold text-amber-800 text-2xl mb-6 text-center">Visión de la Disciplina: Propósitos Formativos 🏛️</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-center min-h-[250px]">
+
+                <!-- Tarjeta 1: Investigar -->
+                <div class="flip-card col-span-1">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-amber-50 border-2 border-amber-200">
+                            <i class="fas fa-magnifying-glass text-amber-600 text-4xl mb-3"></i>
+                            <h3 class="font-bold text-amber-900 text-xl">Investigar</h3>
+                            <p class="text-xs text-gray-600 mt-2 italic font-medium">Haz clic para descubrir</p>
+                        </div>
+                        <div class="flip-card-back bg-amber-100 border-2 border-amber-300">
+                            <p class="text-sm text-gray-700 font-medium">Interpretar fenómenos sociales, históricos y territoriales con evidencia y rigor.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Explicar -->
+                <div class="flip-card col-span-1">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-stone-50 border-2 border-stone-200">
+                           <i class="fas fa-diagram-project text-stone-600 text-4xl mb-3"></i>
+                           <h3 class="font-bold text-stone-900 text-xl">Explicar</h3>
+                           <p class="text-xs text-gray-600 mt-2 italic font-medium">Haz clic para descubrir</p>
+                        </div>
+                        <div class="flip-card-back bg-stone-100 border-2 border-stone-300">
+                            <p class="text-sm text-gray-700 font-medium">Relaciones multicausales, continuidades y cambios en la sociedad.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3: Participar -->
+                <div class="flip-card col-span-1">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-orange-50 border-2 border-orange-200">
+                            <i class="fas fa-hand-holding-heart text-orange-600 text-4xl mb-3"></i>
+                            <h3 class="font-bold text-orange-900 text-xl">Participar</h3>
+                            <p class="text-xs text-gray-600 mt-2 italic font-medium">Haz clic para descubrir</p>
+                        </div>
+                        <div class="flip-card-back bg-orange-100 border-2 border-orange-300">
+                            <p class="text-sm text-gray-700 font-medium">Éticamente en la vida pública, comprendiendo instituciones y poder.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 4: Transformar -->
+                <div class="flip-card col-span-1">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front bg-yellow-50 border-2 border-yellow-200">
+                            <i class="fas fa-seedling text-yellow-600 text-4xl mb-3"></i>
+                            <h3 class="font-bold text-yellow-900 text-xl">Transformar</h3>
+                            <p class="text-xs text-gray-600 mt-2 italic font-medium">Haz clic para descubrir</p>
+                        </div>
+                        <div class="flip-card-back bg-yellow-100 border-2 border-yellow-300">
+                            <p class="text-sm text-gray-700 font-medium">La comunidad con soluciones justas, viables y fundamentadas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LENTES CONCEPTUALES (4 lentes) - gama tierra -->
+        <div id="lentes" class="mt-20 mb-12 md:mb-20">
+            <h2 class="text-3xl sm:text-4xl font-bold text-amber-800 text-center mb-10">Lentes Conceptuales</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Lente 1: Evidencia y Fuentes -->
+                <div class="bg-amber-50 border-2 border-amber-200 rounded-xl p-6 text-center transform hover:scale-105 transition-transform duration-300">
+                    <div class="flex justify-center mb-4">
+                        <i class="fas fa-scroll text-amber-600 text-5xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-amber-800 mb-2">Evidencia y Fuentes</h2>
+                    <p class="text-gray-700 mb-4">Analizar críticamente fuentes para construir conocimiento social, reconociendo perspectivas, sesgos y silencios.</p>
+                    <div class="bg-amber-100 rounded-lg p-3 mt-3">
+                        <p class="text-sm text-amber-800 font-medium">Pregunta: ¿Cómo sabemos lo que sabemos?</p>
+                    </div>
+                </div>
+
+                <!-- Lente 2: Causalidad -->
+                <div class="bg-stone-50 border-2 border-stone-200 rounded-xl p-6 text-center transform hover:scale-105 transition-transform duration-300">
+                    <div class="flex justify-center mb-4">
+                        <i class="fas fa-sitemap text-stone-600 text-5xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-stone-800 mb-2">Causalidad</h2>
+                    <p class="text-gray-700 mb-4">Explicar fenómenos sociales identificando causas múltiples, interacciones y consecuencias a corto, mediano y largo plazo.</p>
+                    <div class="bg-stone-100 rounded-lg p-3 mt-3">
+                        <p class="text-sm text-stone-800 font-medium">Pregunta: ¿Por qué ocurrió esto?</p>
+                    </div>
+                </div>
+
+                <!-- Lente 3: Continuidad y Cambio -->
+                <div class="bg-orange-50 border-2 border-orange-200 rounded-xl p-6 text-center transform hover:scale-105 transition-transform duration-300">
+                    <div class="flex justify-center mb-4">
+                        <i class="fas fa-clock text-orange-600 text-5xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-orange-800 mb-2">Continuidad y Cambio</h2>
+                    <p class="text-gray-700 mb-4">Comprender el tiempo histórico, identificando permanencias, rupturas y transformaciones en sociedades y territorios.</p>
+                    <div class="bg-orange-100 rounded-lg p-3 mt-3">
+                        <p class="text-sm text-orange-800 font-medium">Pregunta: ¿Qué ha cambiado y qué ha permanecido?</p>
+                    </div>
+                </div>
+
+                <!-- Lente 4: Institucionalidad y Ciudadanía -->
+                <div class="bg-yellow-50 border-2 border-yellow-200 rounded-xl p-6 text-center transform hover:scale-105 transition-transform duration-300">
+                    <div class="flex justify-center mb-4">
+                        <i class="fas fa-building-columns text-yellow-600 text-5xl"></i>
+                    </div>
+                    <h2 class="text-2xl font-bold text-yellow-800 mb-2">Institucionalidad y Ciudadanía</h2>
+                    <p class="text-gray-700 mb-4">Analizar el funcionamiento de instituciones, normas y relaciones de poder para participar éticamente en lo público.</p>
+                    <div class="bg-yellow-100 rounded-lg p-3 mt-3">
+                        <p class="text-sm text-yellow-800 font-medium">Pregunta: ¿Cómo funcionan las instituciones y cómo podemos incidir?</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MACRO-COMPETENCIAS DISCIPLINARES (C1 a C6) -->
+        <div id="macro-competencias" class="mb-20">
+            <header class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold text-amber-800 tracking-tight">MACRO-COMPETENCIAS DISCIPLINARES</h2>
+                <p class="mt-3 text-lg text-stone-700 max-w-4xl mx-auto">Capacidades complejas de desempeño que definen el perfil de egreso (C1–C6)</p>
+            </header>
+
+            <!-- Macro C1: Indagación social rigurosa -->
+            <div class="macro-card bg-gradient-to-r from-amber-50 to-stone-50 border-l-4 border-amber-700 rounded-xl p-6 mb-8 shadow-lg">
+                <div class="flex flex-col md:flex-row items-start">
+                    <div class="md:w-1/4 mb-6 md:mb-0 md:mr-8">
+                        <div class="flex items-center mb-4">
+                            <div class="icon-container bg-amber-100">
+                                <i class="fas fa-magnifying-glass text-amber-600 text-3xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-2xl font-bold text-amber-800">C1</h3>
+                                <div class="inline-block px-3 py-1 bg-amber-100 text-amber-700 rounded-full text-sm font-semibold mt-2">
+                                    Indagación social
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-gray-800 mb-3">Investigar fenómenos sociales usando fuentes diversas, confiables y contrastadas.</h4>
+                        <p class="text-gray-700 mb-4">Análisis de fuentes, investigaciones guiadas, informes argumentados, uso crítico de datos y testimonios.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-user-graduate text-amber-500 mr-2"></i>Se evidencia cuando:</h5>
+                                <ul class="text-gray-600 text-sm list-disc pl-5 space-y-1">
+                                    <li>Formula preguntas de investigación social.</li>
+                                    <li>Selecciona y contrasta fuentes diversas.</li>
+                                    <li>Elabora informes con respaldo documental.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-link text-amber-500 mr-2"></i>Conectado con:</h5>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-amber-100 text-amber-700 rounded-full text-xs font-medium">Lente: Evidencia/Fuentes</span>
+                                    <span class="px-3 py-1 bg-stone-100 text-stone-700 rounded-full text-xs font-medium">Lente: Causalidad</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Macro C2: Pensamiento multicausal y sistémico -->
+            <div class="macro-card bg-gradient-to-r from-stone-50 to-orange-50 border-l-4 border-stone-700 rounded-xl p-6 mb-8 shadow-lg">
+                <div class="flex flex-col md:flex-row items-start">
+                    <div class="md:w-1/4 mb-6 md:mb-0 md:mr-8">
+                        <div class="flex items-center mb-4">
+                            <div class="icon-container bg-stone-100">
+                                <i class="fas fa-sitemap text-stone-600 text-3xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-2xl font-bold text-stone-800">C2</h3>
+                                <div class="inline-block px-3 py-1 bg-stone-100 text-stone-700 rounded-full text-sm font-semibold mt-2">
+                                    Pensamiento sistémico
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-gray-800 mb-3">Explicar fenómenos reconociendo causas múltiples, interacciones y consecuencias.</h4>
+                        <p class="text-gray-700 mb-4">Análisis de problemas complejos, mapas causales, explicaciones multicausales, propuestas fundamentadas.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-user-graduate text-stone-500 mr-2"></i>Se evidencia cuando:</h5>
+                                <ul class="text-gray-600 text-sm list-disc pl-5 space-y-1">
+                                    <li>Identifica causas estructurales y coyunturales.</li>
+                                    <li>Relaciona factores sociales, económicos, políticos.</li>
+                                    <li>Elabora explicaciones multicausales.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-link text-stone-500 mr-2"></i>Conectado con:</h5>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-stone-100 text-stone-700 rounded-full text-xs font-medium">Lente: Causalidad</span>
+                                    <span class="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-medium">Lente: Continuidad/Cambio</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Macro C3: Pensamiento temporal y territorial -->
+            <div class="macro-card bg-gradient-to-r from-orange-50 to-yellow-50 border-l-4 border-orange-700 rounded-xl p-6 mb-8 shadow-lg">
+                <div class="flex flex-col md:flex-row items-start">
+                    <div class="md:w-1/4 mb-6 md:mb-0 md:mr-8">
+                        <div class="flex items-center mb-4">
+                            <div class="icon-container bg-orange-100">
+                                <i class="fas fa-map-location-dot text-orange-600 text-3xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-2xl font-bold text-orange-800">C3</h3>
+                                <div class="inline-block px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-sm font-semibold mt-2">
+                                    Tiempo y territorio
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-gray-800 mb-3">Interpretar la relación entre tiempo, espacio y vida social.</h4>
+                        <p class="text-gray-700 mb-4">Líneas de tiempo complejas, análisis histórico-espacial, lectura crítica de mapas y procesos territoriales.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-user-graduate text-orange-500 mr-2"></i>Se evidencia cuando:</h5>
+                                <ul class="text-gray-600 text-sm list-disc pl-5 space-y-1">
+                                    <li>Construye líneas de tiempo interpretativas.</li>
+                                    <li>Analiza transformaciones territoriales.</li>
+                                    <li>Relaciona pasado y presente.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-link text-orange-500 mr-2"></i>Conectado con:</h5>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-medium">Lente: Continuidad/Cambio</span>
+                                    <span class="px-3 py-1 bg-yellow-100 text-yellow-700 rounded-full text-xs font-medium">Lente: Evidencia/Fuentes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Macro C4: Comprensión de instituciones, poder y ciudadanía -->
+            <div class="macro-card bg-gradient-to-r from-yellow-50 to-amber-50 border-l-4 border-yellow-700 rounded-xl p-6 mb-8 shadow-lg">
+                <div class="flex flex-col md:flex-row items-start">
+                    <div class="md:w-1/4 mb-6 md:mb-0 md:mr-8">
+                        <div class="flex items-center mb-4">
+                            <div class="icon-container bg-yellow-100">
+                                <i class="fas fa-building-columns text-yellow-600 text-3xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-2xl font-bold text-yellow-800">C4</h3>
+                                <div class="inline-block px-3 py-1 bg-yellow-100 text-yellow-700 rounded-full text-sm font-semibold mt-2">
+                                    Instituciones y poder
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-gray-800 mb-3">Analizar el funcionamiento de instituciones y relaciones de poder.</h4>
+                        <p class="text-gray-700 mb-4">Análisis de políticas públicas, estudios de caso institucionales, simulaciones democráticas.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-user-graduate text-yellow-500 mr-2"></i>Se evidencia cuando:</h5>
+                                <ul class="text-gray-600 text-sm list-disc pl-5 space-y-1">
+                                    <li>Explica funciones de instituciones locales y nacionales.</li>
+                                    <li>Evalúa mecanismos de participación ciudadana.</li>
+                                    <li>Analiza relaciones de poder en casos concretos.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-link text-yellow-500 mr-2"></i>Conectado con:</h5>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-yellow-100 text-yellow-700 rounded-full text-xs font-medium">Lente: Institucionalidad/Ciudadanía</span>
+                                    <span class="px-3 py-1 bg-amber-100 text-amber-700 rounded-full text-xs font-medium">Lente: Evidencia/Fuentes</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Macro C5: Argumentación social y toma de posición ética -->
+            <div class="macro-card bg-gradient-to-r from-amber-50 to-stone-50 border-l-4 border-amber-700 rounded-xl p-6 mb-8 shadow-lg">
+                <div class="flex flex-col md:flex-row items-start">
+                    <div class="md:w-1/4 mb-6 md:mb-0 md:mr-8">
+                        <div class="flex items-center mb-4">
+                            <div class="icon-container bg-amber-100">
+                                <i class="fas fa-scale-balanced text-amber-600 text-3xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-2xl font-bold text-amber-800">C5</h3>
+                                <div class="inline-block px-3 py-1 bg-amber-100 text-amber-700 rounded-full text-sm font-semibold mt-2">
+                                    Argumentación ética
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-gray-800 mb-3">Sustentar posturas informadas con evidencia y criterios éticos.</h4>
+                        <p class="text-gray-700 mb-4">Ensayos argumentativos, debates fundamentados, posicionamientos públicos con respaldo documental.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-user-graduate text-amber-500 mr-2"></i>Se evidencia cuando:</h5>
+                                <ul class="text-gray-600 text-sm list-disc pl-5 space-y-1">
+                                    <li>Construye tesis con evidencia.</li>
+                                    <li>Participa en debates con argumentos sólidos.</li>
+                                    <li>Evalúa dilemas éticos desde lo social.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-link text-amber-500 mr-2"></i>Conectado con:</h5>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-amber-100 text-amber-700 rounded-full text-xs font-medium">Lente: Institucionalidad/Ciudadanía</span>
+                                    <span class="px-3 py-1 bg-stone-100 text-stone-700 rounded-full text-xs font-medium">Lente: Causalidad</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Macro C6: Acción social informada y transformación comunitaria -->
+            <div class="macro-card bg-gradient-to-r from-stone-50 to-orange-50 border-l-4 border-stone-700 rounded-xl p-6 mb-8 shadow-lg">
+                <div class="flex flex-col md:flex-row items-start">
+                    <div class="md:w-1/4 mb-6 md:mb-0 md:mr-8">
+                        <div class="flex items-center mb-4">
+                            <div class="icon-container bg-stone-100">
+                                <i class="fas fa-people-arrows text-stone-600 text-3xl"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h3 class="text-2xl font-bold text-stone-800">C6</h3>
+                                <div class="inline-block px-3 py-1 bg-stone-100 text-stone-700 rounded-full text-sm font-semibold mt-2">
+                                    Acción comunitaria
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:w-3/4">
+                        <h4 class="text-xl font-bold text-gray-800 mb-3">Diseñar y ejecutar acciones para mejorar el entorno basadas en análisis disciplinar.</h4>
+                        <p class="text-gray-700 mb-4">Proyectos de investigación-acción, campañas de incidencia, propuestas comunitarias evaluadas.</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-user-graduate text-stone-500 mr-2"></i>Se evidencia cuando:</h5>
+                                <ul class="text-gray-600 text-sm list-disc pl-5 space-y-1">
+                                    <li>Diseña proyectos con diagnóstico fundamentado.</li>
+                                    <li>Implementa acciones en su comunidad.</li>
+                                    <li>Evalúa impacto y viabilidad ética.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-gray-700 mb-2 flex items-center"><i class="fas fa-link text-stone-500 mr-2"></i>Conectado con:</h5>
+                                <div class="flex flex-wrap gap-2">
+                                    <span class="px-3 py-1 bg-stone-100 text-stone-700 rounded-full text-xs font-medium">Lente: Institucionalidad/Ciudadanía</span>
+                                    <span class="px-3 py-1 bg-orange-100 text-orange-700 rounded-full text-xs font-medium">Lente: Causalidad</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- GRANDES IDEAS (GI1 a GI4) -->
+        <div id="grandes-ideas" class="bg-stone-50 border-2 border-stone-200 rounded-xl p-8 mb-12 md:mb-20">
+            <header class="text-center mb-10">
+                <h2 class="text-3xl sm:text-4xl font-bold text-stone-800 tracking-tight">GRANDES IDEAS</h2>
+                <p class="mt-3 text-lg text-amber-700 max-w-3xl mx-auto">Comprensiones profundas que organizan el currículo de Ciencias Sociales</p>
+            </header>
+            <div class="grid grid-cols-1 gap-6">
+                <!-- GI 1: Multiperspectividad -->
+                <div class="bg-white p-6 rounded-lg border border-stone-200">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 mr-4"><div class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center"><span class="text-amber-600 font-bold text-lg">1</span></div></div>
+                        <div><h3 class="font-bold text-gray-800 text-xl mb-3">Multiperspectividad</h3><p class="text-gray-700">Toda narrativa sobre un hecho social está influenciada por la posición, intereses y experiencias de quien la cuenta.</p></div>
+                    </div>
+                </div>
+                <!-- GI 2: Sociedad-Territorio -->
+                <div class="bg-white p-6 rounded-lg border border-stone-200">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 mr-4"><div class="w-12 h-12 bg-stone-100 rounded-full flex items-center justify-center"><span class="text-stone-600 font-bold text-lg">2</span></div></div>
+                        <div><h3 class="font-bold text-gray-800 text-xl mb-3">Sociedad-Territorio</h3><p class="text-gray-700">El territorio no es solo un escenario, es un producto social que refleja relaciones de poder y moldea la vida de las personas.</p></div>
+                    </div>
+                </div>
+                <!-- GI 3: Conciencia Histórica -->
+                <div class="bg-white p-6 rounded-lg border border-stone-200">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 mr-4"><div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center"><span class="text-orange-600 font-bold text-lg">3</span></div></div>
+                        <div><h3 class="font-bold text-gray-800 text-xl mb-3">Conciencia Histórica</h3><p class="text-gray-700">El presente es un punto donde convergen las decisiones del pasado y se proyectan las posibilidades del futuro.</p></div>
+                    </div>
+                </div>
+                <!-- GI 4: Ciudadanía Ética -->
+                <div class="bg-white p-6 rounded-lg border border-stone-200">
+                    <div class="flex items-start">
+                        <div class="flex-shrink-0 mr-4"><div class="w-12 h-12 bg-yellow-100 rounded-full flex items-center justify-center"><span class="text-yellow-600 font-bold text-lg">4</span></div></div>
+                        <div><h3 class="font-bold text-gray-800 text-xl mb-3">Ciudadanía Ética</h3><p class="text-gray-700">La calidad de una democracia depende de una ciudadanía informada, crítica y activa, que utiliza mecanismos éticos para buscar el bien común.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- UNIDADES Y DOCUMENTOS INSTITUCIONALES -->
+        <div id="unidades" class="mb-20">
+            <header class="text-center mb-12">
+                <h2 class="text-3xl sm:text-4xl font-bold text-amber-800 tracking-tight">📚 UNIDADES Y DOCUMENTOS INSTITUCIONALES</h2>
+                <p class="mt-3 text-lg text-stone-700 max-w-3xl mx-auto">Acceso a unidades por grado y materiales de apoyo</p>
+            </header>
+
+            <!-- Tabla de Unidades (con enlaces a planeaciones de unidad 1) -->
+            <div class="bg-white rounded-2xl shadow-xl p-6 mb-12">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">Planeaciones Unidad 1 por Grado</h3>
+                <div class="overflow-x-auto">
+                    <table class="unidad-table">
+                        <thead><tr><th>Nivel</th><th>Grado</th><th>Unidad 1</th><th>Enlace a Planeación</th></tr></thead>
+                        <tbody>
+                            <tr><td rowspan="4" class="font-bold"><div class="nivel-badge nivel-emergente">Emergente</div></td><td>Transición</td><td>Mi entorno y yo</td><td><a href="https://drive.google.com/drive/folders/1dZRTDLjiYQ6_IcbX75nvlZmLZRtLV9Jd?usp=drive_link" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                            <tr><td>1°</td><td>Mi familia y mi comunidad</td><td><a href="https://docs.google.com/document/d/1AiGd4zXv3AAD2kjd0WveY3PV1evc9y2pfKR7QygSI8k/edit?usp=sharing" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                            <tr><td>2°</td><td>Mi barrio, sus cambios y oficios</td><td><a href="https://docs.google.com/document/d/1pgmiGMAXzk62SN0Wltqre5QKXlMD9ug4OLWCJV_Z1EE/edit?usp=sharing" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                            <tr><td>3°</td><td>Historia de mi comunidad</td><td><a href="https://docs.google.com/document/d/1tGfUWdu71C0cQ9S4jZu5HjDnB-zclKckUn3cvDMuMTI/edit?usp=sharing" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                            <tr><td rowspan="3" class="font-bold"><div class="nivel-badge nivel-inicial">Analítico inicial</div></td><td>4°</td><td>Mi municipio y su historia</td><td><a href="https://docs.google.com/document/d/1ngWjpxCXjOuSkKfXh0gxT4JrCl4ami_cB-bz6MtWlv4/edit?usp=sharing" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                            <tr><td>5°</td><td>Colombia, un país diverso</td><td><a href="https://docs.google.com/document/d/1lqmdFMA8DAzwZKFdnzJTJ4j8brLkAvWLWgehnuuNXAg/edit?usp=sharing" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                            <tr><td>6°</td><td>Las culturas precolombinas</td><td><a href="https://docs.google.com/document/d/1Tj7eLmEsVpoCyFLZtIX52JgkUveGbTQDPNAqH_5D9Vk/edit?usp=sharing" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                            <tr><td rowspan="3" class="font-bold"><div class="nivel-badge nivel-analitico">Analítico relacional</div></td><td>7°</td><td>Independencia de Colombia: causas y perspectivas</td><td><a href="https://docs.google.com/document/d/13TOD_1XMcxTP7UyHmeT-2POzRO5_TY0PjTamejGyJN0/edit?usp=sharing" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                            <tr><td>8°</td><td>Conflicto y paz en Colombia</td><td><a href="https://docs.google.com/document/d/18uEywt6m2J7KUgV32jPaUqThxPR2dqXi0lOw0doy6pM/edit?usp=sharing" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                            <tr><td>9°</td><td>Colombia en el siglo XX</td><td><a href="https://docs.google.com/document/d/1iVXdNpqEEB92MMa9ErCDXr6kUOWVnfEynQSwV3LU6sg/edit?usp=sharing" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                            <tr><td rowspan="2" class="font-bold"><div class="nivel-badge nivel-abstracto">Abstracto y estratégico</div></td><td>10°</td><td>Globalización y problemas socioambientales</td><td><a href="https://docs.google.com/document/d/1tz4W0PpX79WLjBEDQZdM5_3qQNlTNY14mUqqej7BZn0/edit?usp=sharing" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                            <tr><td>11°</td><td>Ciudadanía y acción en el mundo actual</td><td><a href="https://docs.google.com/document/d/1tz4W0PpX79WLjBEDQZdM5_3qQNlTNY14mUqqej7BZn0/edit?usp=sharing" target="_blank" class="planeacion-link link-planeacion"><i class="fas fa-file-alt mr-1"></i> Ver planeación</a></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Documentos Institucionales (ACTUALIZADO) -->
+            <div class="bg-gradient-to-r from-amber-50 to-stone-50 border-2 border-amber-200 rounded-2xl p-8">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">📄 Documentos Institucionales</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                    <!-- 1. Progresion de grandes ideas -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="flex items-start mb-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-amber-100 rounded-lg flex items-center justify-center mr-4"><i class="fas fa-lightbulb text-amber-600 text-xl"></i></div>
+                            <div><h4 class="text-lg font-bold text-gray-800 mb-1">Progresion de grandes ideas</h4><p class="text-gray-600 text-sm">Documento completo con progresión por bandas</p></div>
+                        </div>
+                        <a href="https://docs.google.com/document/d/158hWOSEnJJMzpskh29oBc27X0Cfj_NX4sBevHH2gyyI/edit?usp=drive_link" target="_blank" class="inline-flex items-center text-amber-600 font-medium hover:text-amber-800"><span>Ver documento</span> <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                    <!-- 2. Rubricas Longitudinales de macrocomptencias -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="flex items-start mb-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-stone-100 rounded-lg flex items-center justify-center mr-4"><i class="fas fa-chart-line text-stone-600 text-xl"></i></div>
+                            <div><h4 class="text-lg font-bold text-gray-800 mb-1">Rubricas Longitudinales</h4><p class="text-gray-600 text-sm">de macrocompetencias</p></div>
+                        </div>
+                        <a href="https://docs.google.com/document/d/17mmsS_ZVVcJ3mmNU5JLmOrPthKyh7TieKyCY9WifV0U/edit?usp=drive_link" target="_blank" class="inline-flex items-center text-stone-600 font-medium hover:text-stone-800"><span>Ver documento</span> <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                    <!-- 3. Lentes Conceptuales -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="flex items-start mb-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mr-4"><i class="fas fa-eye text-orange-600 text-xl"></i></div>
+                            <div><h4 class="text-lg font-bold text-gray-800 mb-1">Lentes Conceptuales</h4><p class="text-gray-600 text-sm">Banco de lentes con progresión</p></div>
+                        </div>
+                        <a href="https://docs.google.com/document/d/1bx7PSYxKic87Cjqw9DbStHEb5yn3PUuUrSUy_mlZBx4/edit?usp=drive_link" target="_blank" class="inline-flex items-center text-orange-600 font-medium hover:text-orange-800"><span>Ver documento</span> <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                    <!-- 4. Mapa de aprendizajes -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                        <div class="flex items-start mb-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mr-4"><i class="fas fa-map text-yellow-600 text-xl"></i></div>
+                            <div><h4 class="text-lg font-bold text-gray-800 mb-1">Mapa de aprendizajes</h4><p class="text-gray-600 text-sm">Progresión T-11 por grado</p></div>
+                        </div>
+                        <a href="https://docs.google.com/document/d/1_CMOE-9Ht3wgoGqGXplN-5X4mrfjwKScIaWV-G_QfEo/edit?usp=sharing" target="_blank" class="inline-flex items-center text-yellow-600 font-medium hover:text-yellow-800"><span>Ver documento</span> <i class="fas fa-arrow-right ml-2"></i></a>
+                    </div>
+                </div>
+                <!-- Asistente IA -->
+                <div class="mt-8 pt-6 border-t border-amber-200">
+                    <div class="bg-gradient-to-r from-purple-50 to-pink-50 border-2 border-purple-200 rounded-xl p-6">
+                        <div class="flex flex-col md:flex-row items-center justify-between">
+                            <div class="text-left mb-4 md:mb-0 md:mr-6">
+                                <h4 class="text-xl font-bold text-purple-800 mb-2">🤖 Asistente IA Sociales</h4>
+                                <p class="text-gray-700 mb-2">Planificación, actividades diferenciadas y rúbricas personalizadas</p>
+                                <div class="flex items-center"><i class="fas fa-robot text-purple-500 mr-2"></i><span class="text-sm text-gray-600">Acceso exclusivo para docentes</span></div>
+                            </div>
+                            <div class="flex space-x-4">
+                                <a href="https://react-j8lfxjrj.stackblitz.io/" target="_blank" class="px-6 py-3 bg-gradient-to-r from-purple-500 to-pink-500 text-white rounded-lg font-bold hover:shadow-xl transition-all duration-300 inline-flex items-center"><i class="fas fa-chalkboard-teacher mr-3"></i> Acceder al Asistente IA</a>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-500 text-sm mt-3 text-center">Herramienta en desarrollo · Basada en el macro currículo de sociales</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-20 pt-8 border-t border-gray-200 text-center">
+            <p class="text-gray-600 mb-2">IED Evelyn Abuchaibe de Daes · Corregimiento La Playa · Departamento de Ciencias Sociales</p>
+            <p class="text-gray-500 text-sm">© 2025 Macro Currículo STEAM · Construido desde la identidad territorial</p>
+        </footer>
+    </div>
+
+    <script>
+        // Flip cards
+        document.querySelectorAll('.flip-card').forEach(card => {
+            card.addEventListener('click', function() { this.classList.toggle('flipped'); });
+        });
+        // Navegación suave
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) window.scrollTo({ top: targetElement.offsetTop - 80, behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
